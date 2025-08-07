@@ -16,5 +16,4 @@ A simple budget tracking application to input income and expenses, analyze month
 python main.py
 ```
 
-## Author
-Generated with MHC
+
