@@ -17,4 +17,4 @@ python main.py
 ```
 
 ## Author
-Generated with 💻 by ChatGPT
+Generated with MHC
